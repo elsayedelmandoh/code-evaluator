@@ -51,6 +51,8 @@ To use the Code Evaluator, follow these steps:
 - Or visit this site:
         [Link](https://code-evaluator-aypzh9o5p2xmsbmeepj8d7.streamlit.app/)
 
+Hugging Face: [code-evaluator](https://huggingface.co/spaces/elsayedelmandoh/code-evaluator) - the Space behind the demo.
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
